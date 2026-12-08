@@ -3,8 +3,7 @@
 **Every cost, gift, guest and bed of a wedding, on one private page that lives
 on your phone.**
 
-**[Open the live demo →](https://aj-protzel.github.io/wedding-tracker/)** —
-a made-up wedding, nothing to sign in to.
+Try it locally with the made-up wedding in `demo-data.json`. The newer event sheet has a live demo: [Road To](https://road-to.pages.dev) ([code](https://github.com/AJ-Protzel/road-to)).
 
 | Costs | Guests | Timeline | Notes |
 |:---:|:---:|:---:|:---:|
@@ -53,8 +52,7 @@ kept falling out of date.
 One HTML file, no build step, no framework. It signs in to your own
 [Supabase](https://supabase.com) project and makes a single call that returns
 everything the page draws. Every table is locked; the page can only read, tick
-a checklist item or add a note. Hosting is any static host — GitHub Pages and
-Cloudflare Pages both work free.
+a checklist item or add a note. Hosting is any static host — Cloudflare Pages works free.
 
 ```
 index.html      the whole app
